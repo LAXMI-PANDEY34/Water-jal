@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" width="420" height="340" fill="none">
+  <rect width="420" height="340" rx="28" fill="#F0F9FF" />
+  <circle cx="340" cy="70" r="46" fill="#BAE6FD" opacity="0.65" />
+  <circle cx="75" cy="275" r="54" fill="#E0F2FE" />
+  <rect x="135" y="54" width="150" height="28" rx="8" fill="#0369A1" />
+  <rect x="172" y="34" width="76" height="24" rx="6" fill="#0284C7" />
+  <path
+    d="M124 94C124 86.268 130.268 80 138 80H282C289.732 80 296 86.268 296 94V268C296 283.464 283.464 296 268 296H152C136.536 296 124 283.464 124 268V94Z"
+    fill="#38BDF8"
+    fill-opacity="0.22"
+    stroke="#0284C7"
+    stroke-width="4"
+  />
+  <path
+    d="M128 168C164 150 202 184 242 164C266 152 282 156 292 162V266C292 280.359 280.359 292 266 292H154C139.641 292 128 280.359 128 266V168Z"
+    fill="#0EA5E9"
+    fill-opacity="0.35"
+  />
+  <rect x="148" y="122" width="124" height="6" rx="3" fill="#0284C7" fill-opacity="0.35" />
+  <rect x="148" y="218" width="124" height="6" rx="3" fill="#0284C7" fill-opacity="0.35" />
+  <rect x="164" y="140" width="92" height="58" rx="12" fill="#FFFFFF" stroke="#0369A1" stroke-width="2.5" />
+  <text x="210" y="166" text-anchor="middle" fill="#0369A1" font-family="Arial, sans-serif" font-size="18" font-weight="700">20L</text>
+  <text x="210" y="185" text-anchor="middle" fill="#0F172A" font-family="Arial, sans-serif" font-size="11" font-weight="600">PURE RO JAL</text>
+  <circle cx="316" cy="242" r="34" fill="#059669" />
+  <path d="M302 242L312 252L332 232" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
